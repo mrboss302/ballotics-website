@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "approval": {
     "subject": "Trump",
-    "approve": 36,
-    "disapprove": 60.6,
-    "delta30": -0.2,
+    "approve": 35.8,
+    "disapprove": 60.7,
+    "delta30": -0.4,
     "asOf": "2026-12-15",
     "approveTrend": [
       51.8,
@@ -30,7 +30,7 @@
       38.3,
       37.1,
       36.2,
-      36
+      35.8
     ],
     "disapproveTrend": [
       43,
@@ -56,12 +56,12 @@
       58.8,
       60.4,
       60.8,
-      60.6
+      60.7
     ]
   },
   "finance": {
     "cycle": 2026,
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-16",
     "dem": {
       "cashOnHand": 51812926.76,
       "receipts": 815890807.04
